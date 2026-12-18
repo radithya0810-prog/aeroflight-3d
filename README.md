@@ -25,6 +25,7 @@ Lalu buka `http://localhost:8777/aeroflight-3d.html`.
 | `Space` | Rem |
 | `X` | Panah vektor gaya 3D |
 | `B` | Panel sandbox + grafik CL–α |
+| `C` | Kamera kabin (first-person) / eksternal |
 | `H` | Info fisika · `M` suara |
 | `P` | Jeda · `R` ulang |
 
